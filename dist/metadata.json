@@ -1,0 +1,262 @@
+{
+	"name": "Magnetic Letter Field",
+	"slug": "magnetic-letter-field",
+	"version": 1,
+	"description": "Every character of the headline is an individual physical object. The cursor projects an invisible magnetic field \u2014 letters lean toward it, push back, and lift away. Hover a word and its letters float upward like iron filings rising from a sheet of paper.",
+	"dependencies": [],
+	"authorName": "@ybouane",
+	"authorUrl": "https://x.com/ybouane",
+	"tags": [
+		"typography",
+		"dom",
+		"magnetic",
+		"playful",
+		"interactive",
+		"saas",
+		"portfolio",
+		"agency",
+		"css",
+		"physics"
+	],
+	"category": "Typography",
+	"featured": true,
+	"dateCreated": 1780272000000,
+	"poster": "/images/heroes/magnetic-letter-field.png",
+	"install": {
+		"package": "@crazygl/hero-magnetic-letter-field"
+	},
+	"config": {
+		"managedWidth": true,
+		"innerWidth": 1180,
+		"managedHeight": true,
+		"defaultHeight": 720,
+		"styleInheritance": "none",
+		"usesCanvas": false,
+		"usesWebGL": false,
+		"usesThree": false,
+		"pointerTracking": true,
+		"resizeTracking": true,
+		"scrollTracking": false,
+		"supportsImages": false,
+		"supportsTransparency": true,
+		"interactive": true,
+		"supportsFontCustomization": true,
+		"interactivityModes": [
+			"pointer",
+			"none"
+		],
+		"interactivity": "pointer"
+	},
+	"customizer": {
+		"sections": [
+			{
+				"label": "Content",
+				"fields": [
+					{
+						"id": "heading",
+						"label": "Heading",
+						"type": "textarea",
+						"default": "Make every\nword magnetic.",
+						"description": "The headline the effect renders. Each character becomes its own magnetic particle. Press Enter to control wrapping."
+					},
+					{
+						"id": "subheading",
+						"label": "Subheading",
+						"type": "textarea",
+						"default": "Move your cursor across the headline \u2014 each letter is its own little particle, pulled, tilted, and lifted by an invisible field."
+					}
+				]
+			},
+			{
+				"label": "Call to Action",
+				"fields": [
+					{
+						"id": "ctaLabel",
+						"label": "CTA Label",
+						"type": "text",
+						"default": "Try it yourself"
+					},
+					{
+						"id": "onCTAClick",
+						"label": "On CTA Click",
+						"type": "text",
+						"default": "",
+						"description": "URL to navigate to when the CTA is clicked. From code, you can also pass a function \u2014 same prop name, type-detected at runtime."
+					}
+				]
+			},
+			{
+				"label": "Magnetism",
+				"fields": [
+					{
+						"id": "magneticStrength",
+						"label": "Magnetic Strength",
+						"type": "slider",
+						"default": 1,
+						"min": 0,
+						"max": 2,
+						"step": 0.01,
+						"description": "How strongly the cursor pulls or pushes nearby letters. 1.0 is the photogenic default \u2014 at 0 letters ignore the cursor; at 2 they snap dramatically."
+					},
+					{
+						"id": "magneticRadius",
+						"label": "Magnetic Radius",
+						"type": "slider",
+						"default": 180,
+						"min": 50,
+						"max": 400,
+						"step": 1,
+						"unit": "px",
+						"description": "Field falloff radius in CSS pixels. 180px feels like a soft halo around the cursor; tighten it for a sharp local effect, widen it for a sweeping wave."
+					},
+					{
+						"id": "repelOrAttract",
+						"label": "Field Polarity",
+						"type": "select",
+						"default": "repel",
+						"options": [
+							{
+								"label": "Repel (push away)",
+								"value": "repel"
+							},
+							{
+								"label": "Attract (pull toward)",
+								"value": "attract"
+							}
+						],
+						"description": "Whether the cursor pushes letters away (classic magnetic feel) or draws them in."
+					},
+					{
+						"id": "maxTiltDegrees",
+						"label": "Max Tilt",
+						"type": "slider",
+						"default": 12,
+						"min": 0,
+						"max": 30,
+						"step": 0.5,
+						"unit": "\u00b0",
+						"description": "How much each letter can rotate toward the cursor when the field is active. 0 = no tilt; 12\u00b0 feels alive without becoming sloppy."
+					}
+				]
+			},
+			{
+				"label": "Spring",
+				"fields": [
+					{
+						"id": "springStiffness",
+						"label": "Spring Stiffness",
+						"type": "slider",
+						"default": 1,
+						"min": 0.1,
+						"max": 2,
+						"step": 0.01,
+						"description": "How fast letters return to their rest position once the cursor moves away. 1.0 = snappy; lower = lazy/floaty; higher = rigid/tight."
+					}
+				]
+			},
+			{
+				"label": "Word Float",
+				"fields": [
+					{
+						"id": "wordFloatStrength",
+						"label": "Word Float Strength",
+						"type": "slider",
+						"default": 0.8,
+						"min": 0,
+						"max": 2,
+						"step": 0.01,
+						"description": "When the cursor is closest to a letter, that letter's whole word lifts upward. 0 = off; 0.8 = a confident hop; 2 = the word jumps off the page."
+					}
+				]
+			},
+			{
+				"label": "Appearance",
+				"fields": [
+					{
+						"id": "textColor",
+						"label": "Text Color",
+						"type": "color",
+						"default": "#111324",
+						"description": "Heading and copy color."
+					},
+					{
+						"id": "accentColor",
+						"label": "Accent Color",
+						"type": "color",
+						"default": "#5b6cff",
+						"description": "Color the letters of the currently hovered word take on. Pick a vivid hue for the strongest pop."
+					},
+					{
+						"id": "headingFontWeight",
+						"label": "Heading Weight",
+						"type": "slider",
+						"default": 800,
+						"min": 400,
+						"max": 900,
+						"step": 100
+					}
+				]
+			},
+			{
+				"label": "Background",
+				"fields": [
+					{
+						"id": "bgColor",
+						"label": "Background Color",
+						"type": "color",
+						"default": "#f5f3ee",
+						"description": "Base background color. The gradient overlay rides on top of this."
+					},
+					{
+						"id": "bgGradient",
+						"label": "Gradient Overlay",
+						"type": "select",
+						"default": "warm-cream",
+						"options": [
+							{
+								"label": "Warm cream",
+								"value": "warm-cream"
+							},
+							{
+								"label": "Cool mist",
+								"value": "cool-mist"
+							},
+							{
+								"label": "Pale lavender",
+								"value": "pale-lavender"
+							},
+							{
+								"label": "Dark studio",
+								"value": "dark-studio"
+							},
+							{
+								"label": "Pure solid",
+								"value": "none"
+							}
+						],
+						"description": "Soft pastel or dark gradient layered over the background color."
+					},
+					{
+						"id": "transparentBackground",
+						"label": "Transparent Background",
+						"type": "toggle",
+						"default": false,
+						"description": "Drop the background entirely \u2014 useful when composing the hero on top of an existing page section."
+					}
+				]
+			},
+			{
+				"label": "Typography",
+				"fields": [
+					{
+						"id": "headingFontFamily",
+						"label": "Heading Font",
+						"type": "font",
+						"default": "Plus Jakarta Sans",
+						"description": "Google Font used for the magnetic headline. Rounded grotesks like Plus Jakarta Sans, Inter and Space Grotesk work best."
+					}
+				]
+			}
+		]
+	}
+}

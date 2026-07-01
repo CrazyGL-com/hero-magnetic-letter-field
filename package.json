@@ -1,0 +1,68 @@
+{
+	"name": "@crazygl/hero-magnetic-letter-field",
+	"version": "0.1.1",
+	"description": "Magnetic Letter Field — Every character of the headline is an individual physical object. The cursor projects an invisible magnetic field — letters lean toward it, push back, and lift away. Hover a word and its letters… A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
+	"type": "module",
+	"main": "./dist/index.js",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		},
+		"./metadata.json": "./metadata.json",
+		"./style.css": "./style.css"
+	},
+	"files": [
+		"dist",
+		"metadata.json",
+		"style.css",
+		"LICENSE"
+	],
+	"dependencies": {
+		"@crazygl/core": "^0.1.1"
+	},
+	"peerDependencies": {
+		"react": ">=18",
+		"react-dom": ">=18"
+	},
+	"license": "Apache-2.0",
+	"author": "ybouane",
+	"homepage": "https://crazygl.com/hero/magnetic-letter-field",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/crazygl-com/hero-magnetic-letter-field.git"
+	},
+	"publishConfig": {
+		"access": "public"
+	},
+	"keywords": [
+		"typography",
+		"dom",
+		"magnetic",
+		"playful",
+		"interactive",
+		"saas",
+		"portfolio",
+		"agency",
+		"css",
+		"physics",
+		"magnetic-letter-field",
+		"crazygl",
+		"hero",
+		"hero-section",
+		"webgl",
+		"react",
+		"animation",
+		"ui",
+		"landing-page",
+		"frontend",
+		"component",
+		"canvas",
+		"three"
+	],
+	"bugs": {
+		"url": "https://github.com/crazygl-com/hero-magnetic-letter-field/issues"
+	}
+}
